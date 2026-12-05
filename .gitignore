@@ -1,0 +1,11 @@
+*.egg-info
+*.egg-info/
+dist/
+*.py[cod]
+*.swp
+.doctrees
+.ipynb_checkpoints
+__pycache__
+/tags
+docs/
+docsrc/_static/social/*.sha

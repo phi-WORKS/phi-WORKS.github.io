@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="phi-WORKS Emblem">
+  <circle cx="128" cy="128" r="120" fill="#0d1017"/>
+  <circle cx="128" cy="128" r="88" fill="#e62626"/>
+  <polygon points="128,54.7 191.5,91.35 191.5,164.65 128,201.3 64.5,164.65 64.5,91.35" fill="#0d1017" stroke="#e62626" stroke-width="4"/>
+</svg>
