@@ -1,0 +1,220 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "phi-WORKS",
+    "org_name": "PHI-WORKS",
+    "repo": "phi-WORKS.github.io",
+    "repo_name": "phi-WORKS",
+    "title": "phi-WORKS",
+    "base_url": "https://phi-works.github.io",
+    "github_url": "https://github.com/phi-WORKS/phi-WORKS.github.io",
+    "emblem": "https://phi-works.github.io/_static/logo.png"
+  },
+  "cards": {
+    "about": {
+      "id": "about",
+      "docname": "about",
+      "type": "article",
+      "title": "About",
+      "url": "https://phi-works.github.io/about.html",
+      "kicker": "phi-WORKS",
+      "description": "About phi-WORKS and its role in the phi ARCHITECT ecosystem.",
+      "description_source": "meta",
+      "emblem": "https://phi-works.github.io/_static/logo.png",
+      "image_alt": "About"
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "article",
+      "title": "Connect",
+      "url": "https://phi-works.github.io/connect.html",
+      "kicker": "phi-WORKS",
+      "description": "Links to phi-WORKS repositories and peer organizations of phi ARCHITECT.",
+      "description_source": "meta",
+      "emblem": "https://phi-works.github.io/_static/logo.png",
+      "image_alt": "Connect"
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "phi-WORKS",
+      "url": "https://phi-works.github.io/",
+      "kicker": "phi-WORKS",
+      "description": "Central portal of phi-WORKS — physical design, parametric 3D CAD/BIM, DIY fabrication, fabrication & habitat orders, and studio habitat operations by phi ARCHITECT.",
+      "description_source": "meta",
+      "emblem": "https://phi-works.github.io/_static/logo.png",
+      "image_alt": "phi-WORKS"
+    },
+    "log/26.339-093500/index": {
+      "id": "log/26.339-093500/index",
+      "docname": "log/26.339-093500/index",
+      "type": "log",
+      "title": "Launching the phi-WORKS Portal & Completing the Five-Org Constellation",
+      "url": "https://phi-works.github.io/log/26.339-093500/",
+      "kicker": "phi-WORKS",
+      "description": "Launching phi-WORKS.github.io and the phi-WORKS GitHub organization profile on the shared Foundation collection-directory architecture, completing live portals across all five phi ARCHITECT peer organizations.",
+      "description_source": "meta",
+      "emblem": "https://phi-works.github.io/_static/logo.png",
+      "image_alt": "Launching the phi-WORKS Portal & Completing the Five-Org Constellation",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.339-093500",
+        "tags": [
+          "phi-works",
+          "maker",
+          "orders",
+          "ingetrazo",
+          "foundation"
+        ],
+        "categories": [
+          "release",
+          "portal",
+          "orders"
+        ]
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://phi-works.github.io/log/",
+      "kicker": "phi-WORKS",
+      "description": "Chronological workshop and development log of phi-WORKS.",
+      "description_source": "meta",
+      "emblem": "https://phi-works.github.io/_static/logo.png",
+      "image_alt": "Log"
+    },
+    "mission/index": {
+      "id": "mission/index",
+      "docname": "mission/index",
+      "type": "article",
+      "title": "Mission",
+      "url": "https://phi-works.github.io/mission/",
+      "kicker": "phi-WORKS",
+      "description": "Mission and engineering philosophy of phi-WORKS — bridging digital design and the material world.",
+      "description_source": "meta",
+      "emblem": "https://phi-works.github.io/_static/logo.png",
+      "image_alt": "Mission"
+    },
+    "projects/index": {
+      "id": "projects/index",
+      "docname": "projects/index",
+      "type": "article",
+      "title": "Projects",
+      "url": "https://phi-works.github.io/projects/",
+      "kicker": "phi-WORKS",
+      "description": "Searchable directory of phi-WORKS parametric CAD, fabrication orders, BIM integration, and studio habitat operations tools.",
+      "description_source": "meta",
+      "emblem": "https://phi-works.github.io/_static/logo.png",
+      "image_alt": "Projects"
+    },
+    "projects/ingetrazo": {
+      "id": "projects/ingetrazo",
+      "docname": "projects/ingetrazo",
+      "type": "project",
+      "title": "IngeTrazo",
+      "url": "https://phi-works.github.io/projects/ingetrazo.html",
+      "subtitle": "Offline 3D architectural/BIM modeller integrated via MCP",
+      "kicker": "phi-WORKS",
+      "hero_kicker": "Upstream Open-Source BIM • MCP Integration",
+      "description": "Offline 3D architectural/BIM modeller (“draw like by hand, tag what you drew, get quantities out”: model -> BIM tags -> IFC -> quantity take-off -> budget), integrated into phi-WORKS & Mount Angel workflows via MCP.",
+      "description_source": "meta",
+      "emblem": "https://phi-works.github.io/_static/logo.png",
+      "image": "https://phi-works.github.io/_static/emblem.svg",
+      "image_alt": "IngeTrazo",
+      "facets": {
+        "github_url": "https://github.com/ingelibre/ingetrazo",
+        "kinds": [
+          "CAD / BIM"
+        ],
+        "topics": [
+          "BIM",
+          "3D Modeling",
+          "IFC",
+          "MCP"
+        ]
+      }
+    },
+    "projects/maker": {
+      "id": "projects/maker",
+      "docname": "projects/maker",
+      "type": "project",
+      "title": "maker",
+      "url": "https://phi-works.github.io/projects/maker.html",
+      "subtitle": "AI-augmented FreeCAD 1.1 parametric CAD, .FCMat physics, and DIY fabrication suite",
+      "kicker": "phi-WORKS",
+      "hero_kicker": "phi-WORKS • maker",
+      "description": "Parametric FreeCAD 1.1 Python framework (phi_works.maker), 24+ native .FCMat engineering material cards, mass & 3D Center-of-Gravity physics, automated BOM/cut-list extraction, and master assemblies (Road Roaster 4W/2W, Kombi Kaddy…",
+      "description_source": "meta",
+      "emblem": "https://phi-works.github.io/_static/logo.png",
+      "image": "https://phi-works.github.io/_static/phi-works.svg",
+      "image_alt": "maker",
+      "facets": {
+        "github_url": "https://github.com/phi-WORKS/maker",
+        "kinds": [
+          "CAD / Fabrication"
+        ],
+        "topics": [
+          "FreeCAD",
+          "CAD",
+          "Fabrication",
+          "BOM"
+        ]
+      }
+    },
+    "projects/manager": {
+      "id": "projects/manager",
+      "docname": "projects/manager",
+      "type": "project",
+      "title": "manager",
+      "url": "https://phi-works.github.io/projects/manager.html",
+      "subtitle": "Lightweight property management, work logging, invoicing, and expense tracker",
+      "kicker": "phi-WORKS",
+      "hero_kicker": "phi-WORKS • Internal Studio App (Private)",
+      "description": "Internal Flask + Pandas/CSV + Pico.css habitat operations web app managing properties, field work logs, statement invoicing, expenses, and payments without SaaS lock-in.",
+      "description_source": "meta",
+      "emblem": "https://phi-works.github.io/_static/logo.png",
+      "image": "https://phi-works.github.io/_static/emblem.svg",
+      "image_alt": "manager",
+      "facets": {
+        "kinds": [
+          "Habitat Operations"
+        ],
+        "topics": [
+          "Habitat",
+          "Operations",
+          "Flask"
+        ]
+      }
+    },
+    "projects/propagate": {
+      "id": "projects/propagate",
+      "docname": "projects/propagate",
+      "type": "project",
+      "title": "propagate",
+      "url": "https://phi-works.github.io/projects/propagate.html",
+      "subtitle": "Greenhouse seed germination and plant potting-up lineage tracker",
+      "kicker": "phi-WORKS",
+      "hero_kicker": "phi-WORKS • Internal Studio App",
+      "description": "Sister Flask + SQLAlchemy application to manager tracking greenhouse seed lots, germination trials, potting-up stages, and plant lineage across habitat zones.",
+      "description_source": "meta",
+      "emblem": "https://phi-works.github.io/_static/logo.png",
+      "image": "https://phi-works.github.io/_static/emblem.svg",
+      "image_alt": "propagate",
+      "facets": {
+        "kinds": [
+          "Habitat Operations"
+        ],
+        "topics": [
+          "Habitat",
+          "Greenhouse",
+          "Flask"
+        ]
+      }
+    }
+  },
+  "labels": {}
+}
